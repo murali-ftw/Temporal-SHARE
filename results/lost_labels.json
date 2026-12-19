@@ -1,0 +1,146 @@
+{
+ "po_lines": 1063256,
+ "no_receipt_share_all": 0.03142234795759441,
+ "no_receipt_share_by_created_year": {
+  "2016": 0.0156,
+  "2017": 0.0188,
+  "2018": 0.0194,
+  "2019": 0.0197,
+  "2020": 0.0226,
+  "2021": 0.0217,
+  "2022": 0.0217,
+  "2023": 0.0197,
+  "2024": 0.0229,
+  "2025": 0.0312,
+  "2026": 0.5155
+ },
+ "no_receipt_share_created_in_test_target_weeks": 0.03178758414360509,
+ "lost_training_labels": {
+  "gap8_a_cutoff_is_training_end": {
+   "labels_lost_share": 0.0616,
+   "lost": 94361,
+   "total": 1531873,
+   "lead_weeks_p10_p50_p90_lost": [
+    3.0,
+    8.0,
+    21.0
+   ],
+   "lead_weeks_p10_p50_p90_kept": [
+    2.0,
+    4.0,
+    11.0
+   ],
+   "ltr_p10_p50_p90_lost": [
+    0.55,
+    1.148,
+    2.878
+   ],
+   "ltr_p10_p50_p90_kept": [
+    0.407,
+    0.731,
+    1.633
+   ],
+   "mean_fill_lost": 0.7497,
+   "mean_fill_kept": 0.8723,
+   "share_fill_below_1_lost": 0.3479,
+   "share_fill_below_1_kept": 0.1928
+  },
+  "gap8_b_cutoff_is_forecast_time": {
+   "labels_lost_share": 0.0119,
+   "lost": 18279,
+   "total": 1531873,
+   "lead_weeks_p10_p50_p90_lost": [
+    11.0,
+    17.0,
+    34.0
+   ],
+   "lead_weeks_p10_p50_p90_kept": [
+    2.0,
+    5.0,
+    11.0
+   ],
+   "ltr_p10_p50_p90_lost": [
+    1.273,
+    2.275,
+    4.456
+   ],
+   "ltr_p10_p50_p90_kept": [
+    0.41,
+    0.741,
+    1.667
+   ],
+   "mean_fill_lost": 0.5863,
+   "mean_fill_kept": 0.8681,
+   "share_fill_below_1_lost": 0.5406,
+   "share_fill_below_1_kept": 0.1983
+  },
+  "gap13_a_cutoff_is_training_end": {
+   "labels_lost_share": 0.0621,
+   "lost": 95025,
+   "total": 1529847,
+   "lead_weeks_p10_p50_p90_lost": [
+    3.0,
+    8.0,
+    21.0
+   ],
+   "lead_weeks_p10_p50_p90_kept": [
+    2.0,
+    4.0,
+    11.0
+   ],
+   "ltr_p10_p50_p90_lost": [
+    0.55,
+    1.167,
+    2.9
+   ],
+   "ltr_p10_p50_p90_kept": [
+    0.406,
+    0.727,
+    1.625
+   ],
+   "mean_fill_lost": 0.7484,
+   "mean_fill_kept": 0.8743,
+   "share_fill_below_1_lost": 0.3481,
+   "share_fill_below_1_kept": 0.1901
+  },
+  "gap13_b_cutoff_is_forecast_time": {
+   "labels_lost_share": 0.0051,
+   "lost": 7840,
+   "total": 1529847,
+   "lead_weeks_p10_p50_p90_lost": [
+    16.0,
+    24.0,
+    41.0
+   ],
+   "lead_weeks_p10_p50_p90_kept": [
+    2.0,
+    5.0,
+    11.0
+   ],
+   "ltr_p10_p50_p90_lost": [
+    1.882,
+    3.072,
+    5.319
+   ],
+   "ltr_p10_p50_p90_kept": [
+    0.41,
+    0.742,
+    1.683
+   ],
+   "mean_fill_lost": 0.5189,
+   "mean_fill_kept": 0.8682,
+   "share_fill_below_1_lost": 0.6129,
+   "share_fill_below_1_kept": 0.1978
+  }
+ },
+ "train_median_fill_rate_orderweek_by_origin": {
+  "2025-01-06": 1.0,
+  "2025-02-17": 1.0,
+  "2025-03-31": 1.0,
+  "2025-05-12": 1.0,
+  "2025-06-23": 1.0,
+  "2025-08-04": 1.0,
+  "2025-09-15": 1.0,
+  "2025-10-27": 1.0
+ }
+}

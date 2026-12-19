@@ -1,0 +1,57 @@
+{
+ "channels": 16072,
+ "weeks": 535,
+ "channel_weeks": 8598520,
+ "channels_never_ordering": 738,
+ "idle_share_weekly_all": 0.8763443011122845,
+ "idle_share_weekly_test_period": 0.8834150170387104,
+ "idle_share_4w_window_all": 0.5473750889359464,
+ "idle_share_4w_window_test_origins": 0.543336236933798,
+ "per_origin": [
+  {
+   "origin": "2025-01-06",
+   "idle_share_4w": 0.6702339472374316
+  },
+  {
+   "origin": "2025-02-17",
+   "idle_share_4w": 0.519723743155799
+  },
+  {
+   "origin": "2025-03-31",
+   "idle_share_4w": 0.6162269785963166
+  },
+  {
+   "origin": "2025-05-12",
+   "idle_share_4w": 0.548158287705326
+  },
+  {
+   "origin": "2025-06-23",
+   "idle_share_4w": 0.5405674464907915
+  },
+  {
+   "origin": "2025-08-04",
+   "idle_share_4w": 0.43099800895968143
+  },
+  {
+   "origin": "2025-09-15",
+   "idle_share_4w": 0.5130662020905923
+  },
+  {
+   "origin": "2025-10-27",
+   "idle_share_4w": 0.507715281234445
+  }
+ ],
+ "observed_share_at_test_origins": {
+  "fill_rate": 0.11562811100049776,
+  "lead_time_ratio": 0.11562811100049776,
+  "fill_rate_orderweek": 0.12079237182677949,
+  "lead_time_ratio_orderweek": 0.12079237182677949
+ },
+ "activity train labels that read 0 at cutoff but are 1 finally (share of positives)": 0.00022250170607253286,
+ "train labels dropped as not yet recorded at cutoff": {
+  "fill_rate": 0.0,
+  "lead_time_ratio": 0.0,
+  "fill_rate_orderweek": 0.07005242262277254,
+  "lead_time_ratio_orderweek": 0.07005242262277254
+ }
+}

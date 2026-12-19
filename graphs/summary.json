@@ -1,0 +1,36 @@
+{
+  "synthetic": {
+    "nodes:channel": 16072,
+    "nodes:supplier": 420,
+    "nodes:part": 620,
+    "nodes:plant": 7,
+    "channel__sourced_from__supplier": 16072,
+    "channel__supplies__part": 16072,
+    "channel__delivers_to__plant": 16072,
+    "ablation/supplier__depends_on__supplier": 260,
+    "ablation/part__stocked_at__plant": 4340
+  },
+  "supplygraph": {
+    "nodes:product": 40,
+    "product__same_plant__product": 360,
+    "product__same_group__product": 179,
+    "product__same_subgroup__product": 48,
+    "ablation/product__same_storage__product": 665
+  },
+  "olist": {
+    "nodes:category": 73,
+    "nodes:seller": 3004,
+    "nodes:state": 22,
+    "seller__sells__category": 6302,
+    "seller__located_in__state": 3004
+  },
+  "dataco": {
+    "nodes:product": 118,
+    "nodes:category": 51,
+    "nodes:department": 11,
+    "nodes:region": 23,
+    "product__in__category": 118,
+    "category__in__department": 51,
+    "product__ordered_in__region": 1543
+  }
+}

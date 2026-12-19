@@ -1,0 +1,10 @@
+panel+history 4.8 s
+fill_rate 2025-01-06 train=184775 eval=1602 open=1501
+fill_rate 2025-02-17 train=184373 eval=1721 open=1571
+fill_rate 2025-03-31 train=183994 eval=1735 open=1634
+fill_rate 2025-05-12 train=184664 eval=1768 open=1621
+fill_rate 2025-06-23 train=184464 eval=1918 open=1799
+fill_rate 2025-08-04 train=184497 eval=2113 open=1972
+fill_rate 2025-09-15 train=185473 eval=1951 open=1863
+fill_rate 2025-10-27 train=185730 eval=2059 open=1966
+total s 1905

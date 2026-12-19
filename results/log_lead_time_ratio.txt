@@ -1,0 +1,10 @@
+panel+history 4.9 s
+lead_time_ratio 2025-01-06 train=184775 eval=1602 open=1501
+lead_time_ratio 2025-02-17 train=184373 eval=1721 open=1571
+lead_time_ratio 2025-03-31 train=183994 eval=1735 open=1634
+lead_time_ratio 2025-05-12 train=184664 eval=1768 open=1621
+lead_time_ratio 2025-06-23 train=184464 eval=1918 open=1799
+lead_time_ratio 2025-08-04 train=184497 eval=2113 open=1972
+lead_time_ratio 2025-09-15 train=185473 eval=1951 open=1863
+lead_time_ratio 2025-10-27 train=185730 eval=2059 open=1966
+total s 2056

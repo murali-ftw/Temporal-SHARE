@@ -1,0 +1,13 @@
+stage,variant,model,target,origin,t0_week,gap,seed,n_params,train_seconds,tuning_trials,round,trial,params,n_train,n_eval,n_eval_open,n_eval_live,roc_auc,pr_auc,mae,rmse,roc_auc_open,pr_auc_open,mae_open,rmse_open,roc_auc_live,pr_auc_live,mae_live,rmse_live
+tune,,open_po,activity,2024-09-23,455,8,0,5,0.006794,1,0,0,"{""C"": 100.0}",26000,1000,839,612,0.539037,0.52273,,,0.498817,0.523808,,,0.489646,0.515156,,
+tune,,dlinear,activity,2024-09-23,455,8,0,1561,0.075138,1,0,0,"{""alpha"": 0.01, ""kernel"": 25}",26000,1000,839,612,0.726882,0.720505,,,0.697097,0.718779,,,0.656593,0.683488,,
+tune,,lightgbm,activity,2024-09-23,455,8,0,25300,2.350756,1,0,0,"{""num_leaves"": 127, ""learning_rate"": 0.03, ""n_estimators"": 100, ""min_child_samples"": 100, ""colsample_bytree"": 0.5, ""reg_lambda"": 1.0}",26000,1000,839,612,0.740498,0.727357,,,0.710514,0.726599,,,0.669202,0.68437,,
+season,with_seasonal,lightgbm,activity,2024-09-23,455,8,0,25300,2.333554,1,,,"{""num_leaves"": 127, ""learning_rate"": 0.03, ""n_estimators"": 100, ""min_child_samples"": 100, ""colsample_bytree"": 0.5, ""reg_lambda"": 1.0}",26000,1000,839,612,0.740498,0.727357,,,0.710514,0.726599,,,0.669202,0.68437,,
+season,no_seasonal,lightgbm,activity,2024-09-23,455,8,0,25300,2.297921,1,,,"{""num_leaves"": 127, ""learning_rate"": 0.03, ""n_estimators"": 100, ""min_child_samples"": 100, ""colsample_bytree"": 0.5, ""reg_lambda"": 1.0}",26000,1000,839,612,0.744834,0.74052,,,0.713973,0.734791,,,0.672512,0.685547,,
+test,,train_mean,activity,2025-01-06,470,8,0,1,2.5e-05,0,,,{},26000,1000,802,522,0.5,0.319,,,0.5,0.336658,,,0.5,0.318008,,
+test,,channel_mean,activity,2025-01-06,470,8,0,1,1.1e-05,0,,,{},26000,1000,802,522,0.646744,0.446045,,,0.616935,0.4441,,,0.609787,0.418958,,
+test,,last_value,activity,2025-01-06,470,8,0,1,9e-06,0,,,{},26000,1000,802,522,0.530216,0.334004,,,0.522508,0.347565,,,0.522083,0.328163,,
+test,,seasonal_naive,activity,2025-01-06,470,8,0,1,9e-06,0,,,{},26000,1000,802,522,0.530512,0.334112,,,0.520934,0.346838,,,0.513385,0.324128,,
+test,,open_po,activity,2025-01-06,470,8,0,5,0.004814,1,,,"{""C"": 100.0}",26000,1000,802,522,0.523166,0.317508,,,0.485739,0.317237,,,0.474914,0.303629,,
+test,,dlinear,activity,2025-01-06,470,8,0,1561,0.072479,1,,,"{""alpha"": 0.01, ""kernel"": 25}",26000,1000,802,522,0.692923,0.506824,,,0.670259,0.515149,,,0.616421,0.440301,,
+test,,lightgbm,activity,2025-01-06,470,8,0,25300,2.350031,1,,,"{""num_leaves"": 127, ""learning_rate"": 0.03, ""n_estimators"": 100, ""min_child_samples"": 100, ""colsample_bytree"": 0.5, ""reg_lambda"": 1.0}",26000,1000,802,522,0.714255,0.558475,,,0.688736,0.550968,,,0.641262,0.497498,,

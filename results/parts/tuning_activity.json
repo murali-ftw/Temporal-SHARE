@@ -1,0 +1,130 @@
+{
+ "open_po": {
+  "best": {
+   "C": 0.0001
+  },
+  "val_score": 0.4386407261080042,
+  "edges_after_round": [
+   {
+    "C": "down edge, widened to 0.001"
+   },
+   {
+    "C": "down edge, widened to 0.0001"
+   },
+   {
+    "C": "down edge, widened to 1e-05"
+   }
+  ],
+  "final_space": {
+   "C": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+   ]
+  },
+  "trials": 18
+ },
+ "dlinear": {
+  "best": {
+   "alpha": 1e-05,
+   "kernel": 5
+  },
+  "val_score": 0.6180297325755322,
+  "edges_after_round": [
+   {
+    "alpha": "down edge, widened to 1e-05",
+    "kernel": "down edge, widened to 3"
+   },
+   {},
+   {
+    "alpha": "down edge, widened to 1e-06"
+   }
+  ],
+  "final_space": {
+   "alpha": [
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+   ],
+   "kernel": [
+    3,
+    5,
+    9,
+    13,
+    25
+   ]
+  },
+  "trials": 18
+ },
+ "lightgbm": {
+  "best": {
+   "num_leaves": 127,
+   "learning_rate": 0.03,
+   "n_estimators": 800,
+   "min_child_samples": 100,
+   "colsample_bytree": 0.312,
+   "reg_lambda": 1.0
+  },
+  "val_score": 0.6513245406358023,
+  "edges_after_round": [
+   {
+    "num_leaves": "up edge, widened to 256",
+    "learning_rate": "down edge, widened to 0.018",
+    "n_estimators": "up edge, widened to 800",
+    "colsample_bytree": "down edge, widened to 0.312"
+   },
+   {
+    "n_estimators": "up edge, widened to 1600",
+    "colsample_bytree": "down edge, widened to 0.195"
+   },
+   {}
+  ],
+  "final_space": {
+   "num_leaves": [
+    15,
+    31,
+    63,
+    127,
+    256
+   ],
+   "learning_rate": [
+    0.018,
+    0.03,
+    0.05,
+    0.1
+   ],
+   "n_estimators": [
+    100,
+    200,
+    400,
+    800,
+    1600
+   ],
+   "min_child_samples": [
+    20,
+    100,
+    500
+   ],
+   "colsample_bytree": [
+    0.195,
+    0.312,
+    0.5,
+    0.8,
+    1.0
+   ],
+   "reg_lambda": [
+    0.0,
+    1.0,
+    10.0
+   ]
+  },
+  "trials": 18
+ }
+}

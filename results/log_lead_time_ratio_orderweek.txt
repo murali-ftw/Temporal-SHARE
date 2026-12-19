@@ -1,0 +1,10 @@
+panel+history 4.9 s
+lead_time_ratio_orderweek 2025-01-06 train=176459 eval=1431 open=1277
+lead_time_ratio_orderweek 2025-02-17 train=174485 eval=2307 open=2016
+lead_time_ratio_orderweek 2025-03-31 train=178529 eval=1507 open=1373
+lead_time_ratio_orderweek 2025-05-12 train=181336 eval=2190 open=1953
+lead_time_ratio_orderweek 2025-06-23 train=180008 eval=1807 open=1635
+lead_time_ratio_orderweek 2025-08-04 train=181123 eval=2239 open=2047
+lead_time_ratio_orderweek 2025-09-15 train=181200 eval=2097 open=1955
+lead_time_ratio_orderweek 2025-10-27 train=181682 eval=1953 open=1841
+total s 765

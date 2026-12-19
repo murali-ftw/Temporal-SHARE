@@ -1,0 +1,188 @@
+{
+ "passed": true,
+ "channels": 16072,
+ "leaky_control_caught": true,
+ "origins": [
+  {
+   "origin": "2025-01-06",
+   "rows_altered": 498134,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 560667,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2025-02-17",
+   "rows_altered": 460478,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 510473,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2025-03-31",
+   "rows_altered": 409906,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 473702,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2025-05-12",
+   "rows_altered": 366639,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 427931,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2025-06-23",
+   "rows_altered": 318049,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 380155,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2025-08-04",
+   "rows_altered": 267688,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 335299,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2025-09-15",
+   "rows_altered": 208051,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 284545,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2025-10-27",
+   "rows_altered": 152797,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 226855,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2024-01-15",
+   "rows_altered": 901346,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 951135,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2024-04-08",
+   "rows_altered": 822842,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 880724,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2024-07-01",
+   "rows_altered": 741436,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 797551,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  },
+  {
+   "origin": "2024-09-23",
+   "rows_altered": 627048,
+   "future_changed": true,
+   "raw_panel_identical": true,
+   "model_inputs_identical": true,
+   "rows_altered_after_cutoff": 707740,
+   "train_labels_identical": {
+    "activity": true,
+    "fill_rate": true,
+    "lead_time_ratio": true,
+    "fill_rate_orderweek": true,
+    "lead_time_ratio_orderweek": true
+   }
+  }
+ ],
+ "seconds": 64.9
+}

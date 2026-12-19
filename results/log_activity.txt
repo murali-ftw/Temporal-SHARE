@@ -1,0 +1,10 @@
+panel+history 5.0 s
+activity 2025-01-06 train=417872 eval=16072 open=13116
+activity 2025-02-17 train=417872 eval=16072 open=12806
+activity 2025-03-31 train=417872 eval=16072 open=13242
+activity 2025-05-12 train=417872 eval=16072 open=13006
+activity 2025-06-23 train=417872 eval=16072 open=13242
+activity 2025-08-04 train=417872 eval=16072 open=13401
+activity 2025-09-15 train=417872 eval=16072 open=13747
+activity 2025-10-27 train=417872 eval=16072 open=13915
+total s 2386

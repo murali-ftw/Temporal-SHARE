@@ -1,0 +1,10 @@
+{
+ "channels": 16072,
+ "qty_ordered cells equal to weekly file (non-zero cells)": 1.0,
+ "qty_ordered cells differing": 0,
+ "qty_received cells equal to weekly file (non-zero cells)": 0.999334411239629,
+ "qty_received cells differing": 664,
+ "brute-force labels checked": 20000,
+ "of which observed": 5902,
+ "mismatches": 0
+}

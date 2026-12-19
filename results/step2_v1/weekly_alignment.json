@@ -1,0 +1,29 @@
+{
+ "channels": 1000,
+ "channel_weeks": 535000,
+ "week_is_monday": true,
+ "qty_ordered agrees, event week": 0.8716,
+ "qty_ordered agrees, known week": 1.0,
+ "qty_received agrees, event week": 0.5602,
+ "qty_received agrees, known week": 1.0,
+ "active rows": 66609,
+ "active rows matched to a PO created that week": 62087,
+ "fill_rate == that week's POs' final fill": 0.9999,
+ "lead_time_ratio == that week's POs' realised ratio (1 day tol)": 0.9999,
+ "weeks between file placement and outcome known: median, p90, max": [
+  5.0,
+  11.0,
+  91.0
+ ],
+ "share of those rows placed before the outcome was known": 0.9988,
+ "active rows with no receipt at all": 1936,
+ "  their fill_rate is null / zero / other": [
+  0,
+  1265,
+  671
+ ],
+ "idle rows carrying a (forward-filled) fill_rate": 0.9406,
+ "multi-PO cohort rows": 0,
+ "last week": "2026-03-30",
+ "weeks": 535
+}
